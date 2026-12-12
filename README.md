@@ -9,6 +9,7 @@ Everything runs locally on your computer — no internet connection, no account,
 **Currently available: Mail**, a small tool to help you organize and find your saved work emails without the hassle.
 
 [![Download for Windows](https://img.shields.io/badge/Download-Office%20Minion%20for%20Windows-2563eb?style=for-the-badge&logo=windows)](https://github.com/HoangPhucMark/OfficeMinions/releases/latest/download/OfficeMinion-Setup.exe)
+[![Download source code](https://img.shields.io/badge/Download-Source%20code%20(zip)-6b7280?style=for-the-badge&logo=github)](https://github.com/HoangPhucMark/OfficeMinions/releases/latest/download/OfficeMinion-source.zip)
 
 **User Guide:** [English](GUIDE.md) · [Tiếng Việt](HUONG_DAN.md)
 
