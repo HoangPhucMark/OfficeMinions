@@ -4,7 +4,7 @@
 
 Office Minion is a collection of lightweight desktop tools designed to make everyday office tasks a little easier.
 
-Everything runs locally on your computer — no internet connection (except for downloading and installing updates), no account, and no registration required.
+Everything runs locally on your computer — no internet connection, no account, and no registration required.
 
 **Currently available: Mail**, a small tool to help you organize and find your saved work emails without the hassle.
 
@@ -41,7 +41,7 @@ Less time organizing files, less time searching, and hopefully a little less fru
 
 Your files and privacy stay under your control.
 
-- **Works offline.** Office Minion does not connect to the internet during normal use(you'd still need internet for installation and update).
+- **Works offline.** Office Minion never connects to the internet, and neither does its installer. You only need internet to download the installer file.
 - **Privacy-conscious.** Reads only basic email metadata (subject, date, sender, and recipients). Email content and attachments are never accessed.
 - **Your emails stay intact.** Never modifies, overwrites, or deletes email contents. It only renames or copies files.
 - **No administrator privileges required.** Install and use it without admin rights.

@@ -13,7 +13,7 @@ Office Minion là ứng dụng nhỏ giúp công việc văn phòng. Công cụ 
 
 1. Tải **`OfficeMinion-Setup.exe`** bằng nút **Download** ở [trang chính](README.md), hoặc dùng file IT gửi cho bạn.
 2. Bấm đúp vào file.
-   - Nếu Windows hiện **"Windows protected your PC"**: bấm **More info → Run anyway**.
+   - Nếu Windows hoặc phần mềm diệt virus hiện cảnh báo (ví dụ **"Windows protected your PC"**): **không chạy file**, hãy liên hệ IT.
 3. Bấm nút màu xanh:
    - Máy chưa có app: nút ghi **Install**.
    - Máy đang có bản cũ: nút ghi **Update to …**. Các cài đặt của bạn được giữ nguyên.
@@ -64,7 +64,7 @@ Tên file mới có dạng:
 ```
 
 - **Ngày**: ngày gửi mail.
-- **IN**: mail bạn nhận. **OUT**: mail bạn gửi, kèm địa chỉ email người gửi.
+- **IN**: mail bạn nhận. **OUT**: mail bạn gửi (kể cả bản bạn tự CC cho mình), kèm địa chỉ email người gửi.
 - Nội dung mail **không bị thay đổi**, chỉ tên file thay đổi.
 - Hai mail trùng tên thì mail sau được thêm `(2)`, `(3)`… App không bao giờ ghi đè file.
 
@@ -75,7 +75,7 @@ Bấm nút **⚙ Name format...** ở góc dưới, cạnh nút Rename:
 - Bấm **▲ ▼** để đổi thứ tự các phần.
 - Chọn kiểu ngày (`2026-12-05`, `20261205`, `05-12-2026`, có giờ), From/To hiện ở mail gửi, mail nhận hay tất cả,
   ký tự nối giữa các phần, hiện người bằng email hay bằng tên.
-- **Name** lấy từ tiêu đề mail, hoặc từ tên file hiện tại (giữ tên bạn đã tự đặt trước đó).
+- **Name** mặc định lấy từ tên file hiện tại: tên bạn đã tự đặt được giữ nguyên, app chỉ thêm các phần khác vào. Có thể chọn lấy từ tiêu đề mail thay vào đó.
 - Tick **Remove "RE:" and "FW:"** để tên gọn hơn.
 - Xem dòng **Example** để biết tên sẽ ra sao, rồi bấm **Save**. **Reset to default** để quay về kiểu mặc định.
 

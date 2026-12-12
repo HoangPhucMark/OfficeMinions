@@ -13,7 +13,7 @@ The app runs entirely on your computer and **never connects to the internet**.
 
 1. Download **`OfficeMinion-Setup.exe`** with the **Download** button on the [home page](README.md), or use the file your IT team sent you.
 2. Double-click it.
-   - If Windows says **"Windows protected your PC"**, click **More info → Run anyway**.
+   - If Windows or your antivirus shows a warning (for example **"Windows protected your PC"**), **do not run the file**. Contact your IT team.
 3. Click the blue button:
    - **Install** if the app is not on this computer yet.
    - **Update to …** if an older version is installed. Your settings are kept.
@@ -56,7 +56,7 @@ New names look like this:
 ```
 
 - **Date**: the day the email was sent.
-- **IN**: an email you received. **OUT**: an email you sent; its name also has the sender's address.
+- **IN**: an email you received. **OUT**: an email you sent (also the copy you get when you CC yourself); its name also has the sender's address.
 - The emails themselves are **not changed**, only their file names.
 - If two emails would get the same name, the second one gets `(2)`, `(3)`… No file is ever overwritten.
 
@@ -70,7 +70,7 @@ Click **⚙ Name format...** at the bottom, next to the Rename button.
   - whether From and To appear on sent emails, received emails or both;
   - the character between parts;
   - whether people are shown by email address or by name.
-- **Name** comes from the email's subject, or from the current file name if you want to keep a name you gave it earlier.
+- **Name** comes from the current file name by default, so a name you gave the file is kept and the other parts are added to it. You can choose the email's subject instead.
 - Tick **Remove "RE:" and "FW:"** for shorter names.
 - Check the **Example** line, then click **Save**. **Reset to default** brings back the standard format.
 
