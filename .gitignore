@@ -1,0 +1,22 @@
+# This repository is PUBLIC and holds only the user documents.
+# The source code, scripts, tests and notes stay on the maintainer's computer.
+# Everything is ignored except the files listed with "!" below.
+*
+!.gitignore
+!README.md
+!GUIDE.md
+!HUONG_DAN.md
+
+# Never publish, even if a rule above is changed later.
+CLAUDE.md
+CLAUDE.local.md
+**/CLAUDE.md
+**/CLAUDE.local.md
+.claude/
+*.msg
+*.eml
+*.pst
+*.ost
+*.pfx
+*.p12
+.env
