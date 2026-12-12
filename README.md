@@ -1,32 +1,52 @@
 # Office Minion
 
-Small, safe tools for everyday office work on Windows. Everything runs on your computer: no internet, no account.
+**Small, safe tools for everyday office work on Windows.**
+
+Office Minion is a collection of lightweight desktop tools designed to make everyday office tasks a little easier.
+
+Everything runs locally on your computer — no internet connection (except for downloading and installing updates), no account, and no registration required.
+
+**Currently available: Mail**, a small tool to help you organize and find your saved work emails without the hassle.
 
 [![Download for Windows](https://img.shields.io/badge/Download-Office%20Minion%20for%20Windows-2563eb?style=for-the-badge&logo=windows)](https://github.com/HoangPhucMark/OfficeMinions/releases/latest/download/OfficeMinion-Setup.exe)
 
-User guide: **[English](GUIDE.md)** · **[Tiếng Việt](HUONG_DAN.md)**
+**User Guide:** [English](GUIDE.md) · [Tiếng Việt](HUONG_DAN.md)
+
+---
 
 ## What it does
 
-**Mail**: keep saved Outlook emails (`.msg`, `.eml`) tidy and easy to find.
+### Mail
 
-- **Clear file names.** For example, `2026-12-05_IN_Quote December.msg` shows the date, whether you received or sent the email, and its subject. You choose which parts to include and their order.
-- **Find any email fast.** Search by subject, sender, recipient, date or type. Search works even on emails that are not renamed yet.
-- **Open, copy, undo.** Open an email in Outlook with a double-click. Copy selected emails to another folder. Undo a rename with one click.
-- **New emails noticed.** When you save more emails into the folder, the app shows which ones still need a name.
+For anyone who saves a lot of work emails and sometimes struggles to find the right one later.
+
+When you have hundreds or thousands of saved emails, keeping them organized can become a chore. Office Minion helps make that a little easier.
+
+- **Keep things organized.** Rename emails into clear, consistent file names, such as `2026-12-05_IN_Quote December.msg`. Choose which details to include and how they are arranged.
+- **Find what you need.** Search by subject, sender, recipient, date, or email type. No need to rename everything first — search works on your existing files too.
+- **Work with less hassle.** Double-click to open an email in Outlook, copy selected emails to another folder, or undo a rename with one click.
+- **Keep up with new emails.** When you save more emails into the folder, Office Minion lets you know which ones haven't been renamed yet.
+
+Less time organizing files, less time searching, and hopefully a little less frustration in your workday.
 
 ## How to use
 
-1. Click **Download** above, open `OfficeMinion-Setup.exe` and click **Install**.
-   If Windows says *"Windows protected your PC"*, click **More info → Run anyway**.
-2. In Outlook, drag the emails you want to keep into a folder.
-3. Open **Office Minion**, choose **Mail → Choose folder...**, then click **Rename**.
+1. Click **Download** above to download `OfficeMinion-Setup.exe`.
+2. Save your emails from Outlook into a folder on your computer.
+3. Launch **Office Minion**, go to **Mail → Choose folder...**, and select the folder containing your emails.
 
-To update, download the new installer and click **Update**. Your settings are kept.
+**Updating:** Download the latest installer and run it. Click **Update** to install the new version while keeping your existing settings.
 
 ## Safe by design
 
-- Works offline. It never connects to the internet.
-- Reads only basic email details (subject, date, sender, recipients), never the content or attachments.
-- Never changes, overwrites or deletes your emails. It only renames or copies files.
-- No admin rights needed. You can uninstall it from **Settings → Apps** at any time.
+Your files and privacy stay under your control.
+
+- **Works offline.** Office Minion does not connect to the internet during normal use(you'd still need internet for installation and update).
+- **Privacy-conscious.** Reads only basic email metadata (subject, date, sender, and recipients). Email content and attachments are never accessed.
+- **Your emails stay intact.** Never modifies, overwrites, or deletes email contents. It only renames or copies files.
+- **No administrator privileges required.** Install and use it without admin rights.
+- **Easy to remove.** Uninstall anytime through **Windows Settings → Apps**.
+
+---
+
+*Built to make everyday office work a little less tedious.*
